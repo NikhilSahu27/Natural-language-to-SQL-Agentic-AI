@@ -1,0 +1,10 @@
+langgraph>=0.0.10
+langchain-core
+mysql-connector-python
+python-dotenv
+requests
+pandas
+pytest
+openpyxl
+dotenv
+langgraph-checkpoint-sqlite
