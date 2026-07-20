@@ -8,7 +8,3 @@ outputs/checkpoints.sqlite-shm
 outputs/checkpoints.sqlite-wal
 *.sqlite
 *.log
-Helper Guide - Natural Language SQL Data Agent using LangGraph and MySQL.docx
-Agentic AI Evaluation Rubric - L2.xlsx
-~$Agentic AI Evaluation Rubric - L2.xlsx
-Agentic AI Assignment - L2.docx
